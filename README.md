@@ -6,6 +6,7 @@ it consists of all the leetcode problems i have solved and can be used to revise
 ## Array
 |  |
 | ------- |
+| [0485-max-consecutive-ones](https://github.com/Pixellakshaya/LEETCODE-SOLVED-REVISION/tree/master/0485-max-consecutive-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/Pixellakshaya/LEETCODE-SOLVED-REVISION/tree/master/1572-matrix-diagonal-sum) |
 ## Matrix
 |  |
